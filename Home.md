@@ -1,8 +1,12 @@
 #Git Commands 
 
-git init 
+##git init 
+
+
 
 git status 
+
+
 
 git commit -m""
 
